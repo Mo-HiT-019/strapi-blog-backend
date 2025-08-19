@@ -1,0 +1,19 @@
+module.exports={
+    routes:[{
+        method:'GET',
+        handler:'custom.blogList',
+        path:'/blogs',
+        config:{
+            auth:false,
+            middlewares:[],
+        }
+    },{
+        method:'GET',
+        handler:'custom.findBySlug',
+        path:'/blogs/:slug',  
+        config:{  
+            auth:false,
+            middlewares:[],
+        }
+    }]
+}

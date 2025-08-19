@@ -1,0 +1,11 @@
+module.exports={
+    routes:[{
+        method:'GET',
+        handler:'custom.categoryBased',
+        path:'/categories',
+        config:{
+            auth:false,
+            middlewares:[],
+        }
+    }]
+}
